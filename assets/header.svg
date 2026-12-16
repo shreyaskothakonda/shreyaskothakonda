@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Shreyas Kothakonda</title>
+  <desc id="desc">Web designer and developer in Bengaluru, India. Webflow Certified Partner. Open for new projects.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1f1a5f" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="82%" cy="18%" r="60%">
+      <stop offset="0" stop-color="#1a258d" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#080528" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1280" height="420" rx="20"/></clipPath>
+    <style>
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.12em; }
+      .serif { font-family: "Instrument Serif", Georgia, "Times New Roman", serif; }
+      .sans { font-family: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .pulse { transform-origin: 84px 357px; animation: pulse 2.4s ease-out infinite; }
+      @keyframes pulse { 0% { transform: scale(1); opacity: .55 } 100% { transform: scale(3); opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none; opacity: 0 } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="420" fill="#080528"/>
+    <rect width="1280" height="420" fill="url(#grid)"/>
+    <rect width="1280" height="420" fill="url(#glow)"/>
+
+    <text x="72" y="84" class="mono" font-size="18" fill="#7c7eb6">SHREYAS.LIVE / PORTFOLIO</text>
+    <text x="1208" y="84" class="mono" font-size="18" fill="#7c7eb6" text-anchor="end">BENGALURU, IN</text>
+
+    <text x="68" y="212" class="serif" font-size="104" fill="#ffffff">Shreyas Kothakonda</text>
+    <text x="72" y="262" class="sans" font-size="28" fill="#d3d6ef">Web designer and developer. I take sites from Figma to fast, finished code.</text>
+
+    <line x1="72" y1="312" x2="1208" y2="312" stroke="#2d2680" stroke-width="1"/>
+
+    <circle class="pulse" cx="84" cy="357" r="7" fill="#c41e1e"/>
+    <circle cx="84" cy="357" r="7" fill="#c41e1e"/>
+    <text x="104" y="362" class="mono" font-size="18" fill="#ffffff">OPEN FOR NEW PROJECTS</text>
+    <text x="1208" y="362" class="mono" font-size="18" fill="#7c7eb6" text-anchor="end">WEBFLOW CERTIFIED PARTNER  ·  6+ YEARS</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="419" rx="19.5" fill="none" stroke="#2d2680"/>
+</svg>
